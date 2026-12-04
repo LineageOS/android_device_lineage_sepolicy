@@ -1,3 +1,6 @@
+# BroadcastRadio HAL
+/(vendor|system/vendor)/bin/hw/android\.hardware\.broadcastradio-service\.qti     u:object_r:hal_broadcastradio_default_exec:s0
+
 # LiveDisplay HAL
 /(vendor|system/vendor)/bin/hw/vendor\.lineage\.livedisplay-service\.sdm          u:object_r:hal_lineage_livedisplay_qti_exec:s0
 
