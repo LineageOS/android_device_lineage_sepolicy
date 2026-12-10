@@ -37,6 +37,9 @@ allow mediashell_app audioserver:fifo_file { write };
 
 allow mediashell_app proc_vendor_sched:dir search;
 
+# Chromium reads the kernel version for its crash reports
+allow mediashell_app proc_version:file r_file_perms;
+
 # suppress denials for non-API accesses.
 dontaudit mediashell_app proc:file read;
 
